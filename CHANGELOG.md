@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5ae2eb3] - 2026-12-24 01:29:00 IST
+
+- **Progression**: `c0c3655` --> `5ae2eb3`
+- **Old Commit Hash**: `c0c3655`
+- **New Commit Hash**: `5ae2eb3`
+- **Timestamp (IST)**: `2026-12-24 01:29:00 IST`
+- **Commit Message**: `chore(template): add Notifyloop workspace template baseline`
+
+### Progression Summary
+Added the Notifyloop workspace baseline: .gitignore, CHANGELOG.md, PROMPT.md, opencode.json and the folder README stubs.
+Wired the nested commit-progression skill, AGENTS.md and /commit command into opencode.json.
+Registered the keylogger source and helper scripts under setup/keylogger/Windows while excluding klog_main.exe and local *.log files.
+Kept Source-Code/, apk/, assets/screenshots/ and setup/keylogger/Windows/logs/ as placeholder folders.
+
+### Keylogger Report
+Newest local log is setup/keylogger/Windows/logs/2026-12-23__18-00-28.log (1.6 KB, written 2026-12-23 18:10 IST) and was not included in this commit.
+It records VS Code/opencode setup typing, a /com attempt and copy-paste actions from the prior day, not this baseline commit session.
+check.ps1 reported BUILT no and RUNNING no, so no keylogger log was recorded for this session.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
