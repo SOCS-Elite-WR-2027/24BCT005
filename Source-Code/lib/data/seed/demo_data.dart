@@ -1,3 +1,0 @@
-class DemoData {
-  DemoData._();
-}
